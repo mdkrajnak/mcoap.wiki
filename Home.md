@@ -1,6 +1,6 @@
-Welcome to the mcoap wiki!
+# Welcome to the mcoap wiki!
 
-References
+## References
 
 [Home Page](http://coap.technology/)
 
